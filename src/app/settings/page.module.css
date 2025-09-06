@@ -1,0 +1,528 @@
+/* ===================================================================================== */
+
+.main_title {
+   font-size: 80px;
+   margin-top: 20px;
+   margin-bottom: 40px;
+   text-align: center;
+}
+
+.font_row {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+}
+
+.font_row_1 {
+   display: grid;
+   align-content: space-between;
+}
+
+.font_title {
+   font-size: 50px;
+   margin: 0;
+}
+
+.font_flex {
+   display: flex;
+   padding: 50px 0;
+}
+
+.font_1 {
+   width: 300px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   background-color: white;
+
+   margin-right: 80px;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+
+   font-size: 50px;
+}
+
+.font_settings_1 {
+   width: 100px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   background-color: white;
+}
+
+.font_2 {
+   width: 300px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   background-color: white;
+
+   margin-right: 80px;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+
+   font-size: 50px;
+}
+
+/* ===================================================================================== */
+
+.list_rows_flex {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+}
+
+/* ===================================================================================== */
+
+.category_of_words {
+   display: flex;
+
+   margin-bottom: 60px;
+}
+
+.category_of_words_div {
+   width: 300px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   background-color: white;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+
+   margin-right: 80px;
+}
+
+.category_of_words_div_p {
+   font-size: 60px;
+
+   margin: 0;
+}
+
+.category_of_words_input {
+   width: 300px;
+   height: 100px;
+
+   font-size: 50px;
+
+   margin-right: 80px;
+}
+
+/* ===================================================================================== */
+
+.category_of_words_div_color_general {
+   width: 100px;
+   height: 100px;
+
+   border: 1px solid black;
+   /* border-radius: 20px;
+
+   margin: 20px; */
+}
+
+/* ===================================================================================== */
+/* ===================================================================================== */
+/* ===================================================================================== */
+/* ===================================================================================== */
+/* ===================================================================================== */
+
+.s2_p_select_sound_mode_or_word_mode {
+   font-size: 40px;
+
+   margin-top: 40px;
+   margin-bottom: 40px;
+}
+
+.s2_div_select_sound_mode_or_word_mode {
+   margin-bottom: 30px;
+}
+
+/* ===================================================================================== */
+
+.s2_btn_mode_sound {
+   width: 200px;
+   height: 70px;
+
+   font-size: 35px;
+
+   margin-right: 20px;
+}
+
+.s2_btn_change_language {
+   background-color: #AAE8F6;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 35px;
+
+   margin-left: 20px;
+}
+
+/* ===================================================================================== */
+
+.s2_btn_number {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-right: 20px;
+}
+
+.s2_btn_mode_word {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-left:  20px;
+}
+
+/* ===================================================================================== */
+
+.s2_btn_how_to_read {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-right: 20px;
+}
+ 
+.s2_btn_part_of_speech {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-left: 20px;
+}
+
+/* ===================================================================================== */
+
+.s2_selected_category_button {
+   background-color: #AAE8F6;
+}
+
+/* ===================================================================================== */
+/* ===================================================================================== */
+/* ===================================================================================== */
+/* ===================================================================================== */
+/* ===================================================================================== */
+
+.btn_save_settings_div {
+   width: 600px;
+   height: 100px;
+
+   margin: 0 auto;
+}
+
+.btn_save_settings {
+   width: 600px;
+   height: 100px;
+
+   font-size: 50px;
+}
+/* ===================================================================================== */
+
+.list_edit_section {
+   display: none;
+}
+
+.btn_settings_list_back {
+   font-size: 50px;
+}
+
+/* ===================================================================================== */
+
+.category_of_words_div_into_settings {
+   width: 300px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+
+   margin-right: 80px;
+}
+
+.category_of_words_p_into_settings {
+   font-size: 60px;
+
+   margin: 0;
+}
+
+/* ===================================================================================== */
+
+.div_font_flex {
+   display: flex;
+}
+
+.div_font_main {
+   width: 100px;
+   height: 100px;
+
+   border: 1px solid black;
+   border-radius: 20px;
+
+   margin: 20px;
+}
+
+/* ===================================================================================== */
+
+.div_font_1 { background-color: hsl(0, 100%, 50%); }
+.div_font_2 { background-color: hsl(0, 100%, 80%); }
+.div_font_3 { background-color: hsl(30, 100%, 50%); }
+.div_font_4 { background-color: hsl(30, 100%, 80%); }
+.div_font_5 { background-color: hsl(60, 100%, 50%); }
+.div_font_6 { background-color: hsl(60, 100%, 80%); }
+
+.div_font_7 { background-color: hsl(90, 100%, 50%); }
+.div_font_8 { background-color: hsl(90, 100%, 80%); }
+.div_font_9 { background-color: hsl(120, 100%, 50%); }
+.div_font_10 { background-color: hsl(120, 100%, 80%); }
+.div_font_11 { background-color: hsl(180, 100%, 50%); }
+.div_font_12 { background-color: hsl(180, 100%, 80%); }
+
+.div_font_13 { background-color: hsl(190, 100%, 50%); }
+.div_font_14 { background-color: hsl(190, 100%, 80%); }
+.div_font_15 { background-color: hsl(210, 100%, 60%); }
+.div_font_16 { background-color: hsl(210, 100%, 80%); }
+.div_font_17 { background-color: hsl(90, 100%, 60%); }
+.div_font_18 { background-color: hsl(90, 100%, 70%); }
+
+.div_font_19 { background-color: hsl(90, 100%, 80%); }
+.div_font_20 { background-color: hsl(90, 100%, 90%); }
+.div_font_21 { background-color: hsl(120, 100%, 50%); }
+.div_font_22 { background-color: hsl(120, 100%, 60%); }
+.div_font_23 { background-color: hsl(120, 100%, 70%); }
+.div_font_24 { background-color: hsl(120, 100%, 80%); }
+
+.div_font_25 { background-color: hsl(120, 100%, 90%); }
+.div_font_26 { background-color: hsl(180, 100%, 50%); }
+.div_font_27 { background-color: hsl(180, 100%, 60%); }
+.div_font_28 { background-color: hsl(180, 100%, 70%); }
+.div_font_29 { background-color: hsl(180, 100%, 80%); }
+.div_font_30 { background-color: hsl(180, 100%, 90%); }
+
+.div_font_31 { background-color: hsl(190, 100%, 50%); }
+.div_font_32 { background-color: hsl(190, 100%, 60%); }
+.div_font_33 { background-color: hsl(190, 100%, 70%); }
+.div_font_34 { background-color: hsl(190, 100%, 80%); }
+.div_font_35 { background-color: hsl(190, 100%, 90%); }
+.div_font_36 { background-color: hsl(210, 66%, 47%); }
+
+.div_font_37 { background-color: hsl(220, 100%, 60%); }
+.div_font_38 { background-color: hsl(230, 100%, 70%); }
+.div_font_39 { background-color: hsl(240, 100%, 80%); }
+.div_font_40 { background-color: hsl(250, 100%, 90%); }
+.div_font_41 { background-color: hsl(300, 100%, 50%); }
+.div_font_42 { background-color: hsl(300, 100%, 60%); }
+
+/* ===================================================================================== */
+
+.font_edit_section {
+   display: none;
+}
+
+.btn_settings_font_back {
+   font-size: 50px;
+}
+
+/* ===================================================================================== */
+
+.fss_item_wraper {
+   display: flex;
+
+   margin: 0 auto;
+
+   width: 90%;
+}
+
+.fss_item_div {
+   display: flex;
+}
+
+.fss_main_font_div {
+   width: 250px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   background-color: white;
+
+   margin: 20px auto;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+
+   font-size: 50px;
+}
+
+.fss_item {
+   width: 250px;
+   height: 100px;
+
+   border: 1px solid black;
+
+   background-color: white;
+
+   margin: 20px;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+
+   font-size: 50px;
+}
+
+.fss_item_p_font_1 { font-family: 'font_1'; }
+.fss_item_p_font_2 { font-family: 'font_2'; }
+
+.fss_item_p_font_3 { font-family: 'font_3'; }
+.fss_item_p_font_4 { font-family: 'font_4'; }
+
+.fss_item_p_font_5 { font-family: 'font_5'; }
+.fss_item_p_font_6 { font-family: 'font_6'; }
+
+.fss_item_p_font_7 { font-family: 'font_7'; }
+.fss_item_p_font_8 { font-family: 'font_8'; }
+
+.fss_item_p_font_9 { font-family: 'font_9'; }
+.fss_item_p_font_10 { font-family: 'font_10'; }
+
+.fss_item_p_font_11 { font-family: 'font_11'; }
+.fss_item_p_font_12 { font-family: 'font_12'; }
+
+.fss_item_p_font_13 { font-family: 'font_13'; }
+.fss_item_p_font_14 { font-family: 'font_14'; }
+
+.fss_item_p_font_15 { font-family: 'font_15'; }
+.fss_item_p_font_16 { font-family: 'font_16'; }
+
+.fss_item_p_font_17 { font-family: 'font_17'; }
+.fss_item_p_font_18 { font-family: 'font_18'; }
+
+.fss_item_p_font_19 { font-family: 'font_19'; }
+.fss_item_p_font_20 { font-family: 'font_20'; }
+
+.fss_item_p_font_21 { font-family: 'font_21'; }
+.fss_item_p_font_22 { font-family: 'font_22'; }
+
+.fss_item_p_font_23 { font-family: 'font_23'; }
+.fss_item_p_font_24 { font-family: 'font_24'; }
+
+.fss_item_p_font_25 { font-family: 'font_25'; }
+.fss_item_p_font_26 { font-family: 'font_26'; }
+
+/* ===================================================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

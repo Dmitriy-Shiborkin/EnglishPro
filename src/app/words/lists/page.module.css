@@ -1,0 +1,762 @@
+/* ===================================================================================== */
+
+#link {
+   font-size: 35px;
+}
+
+
+
+
+
+
+
+
+
+
+/* ============================ section 1 ============================== */
+
+/* ===================================================================================== */
+
+.s1_p_title {
+   font-size: 50px;
+
+   margin-top: 70px;
+   margin-bottom: 40px;
+
+   text-align: center;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_p_title {
+      font-size: 5vh;
+
+      margin-top: 3vh;
+      margin-bottom: 3vh;
+   }
+
+}
+
+/* ===================================================================================== */
+
+.s1_two_columns {
+   width: 820px;
+
+   display: flex;
+
+   margin: 0 auto;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_two_columns {
+      width: 100%;
+
+      display: flex;
+
+      margin: auto;
+   }
+
+}
+
+/* ===================================================================================== */
+
+.s1_column_1 {
+   margin-right: 10px;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_column_1 {
+      width: 50vh;
+
+      margin: 0;
+   }
+
+}
+
+/* ===================================================================================== */
+
+.s1_column_2 {
+   margin-left: 10px;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_column_2 {
+      width: 50vh;
+
+      margin: 0;
+   }
+
+}
+
+/* ===================================================================================== */
+
+.s1_category_button {
+   width: 400px;
+   height: 100px;
+
+   margin: 20px auto;
+
+   background-color: #D7E5FF;
+   outline: 1px solid black;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_category_button {
+      width: 90%;
+      height: 10%;
+
+      margin: 10px auto;
+
+   }
+
+}
+
+/* ===================================================================================== */
+
+.s1_title_list {
+   font-size: 50px;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_title_list {
+      font-size: 3vh;
+   }
+
+}
+
+/* ===================================================================================== */
+
+.s1_selected_category_button {
+   outline: 6px solid black
+}
+
+/* ===================================================================================== */
+
+
+.s1_btn_to_section_2_div {
+   width: 500px;
+   height: 100px;
+
+   margin: 100px auto 0;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_btn_to_section_2_div {
+      width: 100%;
+      height: 10vh;
+
+      font-size: 5vh;
+
+      position: absolute;
+      bottom: 0;
+   }
+}
+
+/* ===================================================================================== */
+
+.s1_btn_to_section_2 {
+   width: 500px;
+   height: 100px;
+
+   background-color: #B8D0FF;
+
+   font-size: 40px;
+}
+
+@media screen and (min-width:320px) and (max-width:500px) {
+
+   .s1_btn_to_section_2 {
+      width: 100%;
+      height: 10vh;
+
+      font-size: 5vh;
+
+      position: absolute;
+      bottom: 0;
+   }
+}
+
+/* ===================================================================================== */
+
+/* ============================ section 1 ============================== */
+
+/* ============================ section 2 ============================== */
+
+.section_2 {
+   display: none;
+   justify-content: center;
+   justify-items: center;
+}
+
+.s2_p_title {
+   text-align: center;
+   font-size: 50px;
+   margin: 10px;
+}
+
+.s2_p_title_enter_the_numbers {
+   font-size: 30px;
+}
+
+.s2_input {
+   width: 200px;
+   height: 50px;
+
+   font-size: 35px;
+}
+
+.s2_p_select_sound_mode_or_word_mode {
+   font-size: 40px;
+
+   margin-top: 40px;
+   margin-bottom: 40px;
+}
+
+.s2_div_select_sound_mode_or_word_mode {
+   margin-bottom: 30px;
+}
+
+/* ===================================================================================== */
+
+.s2_btn_mode_sound {
+   width: 200px;
+   height: 70px;
+
+   font-size: 35px;
+
+   margin-right: 20px;
+}
+
+.s2_btn_change_language {
+   background-color: #AAE8F6;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 35px;
+
+   margin-left: 20px;
+}
+
+/* ===================================================================================== */
+
+.s2_btn_number {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-right: 20px;
+}
+
+.s2_btn_mode_word {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-left:  20px;
+}
+
+/* ===================================================================================== */
+
+.s2_btn_how_to_read {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-right: 20px;
+}
+ 
+.s2_btn_part_of_speech {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 30px;
+
+   margin-left: 20px;
+}
+
+/* ===================================================================================== */
+
+/* .s2_selected_category_button {
+   background-color: #AAE8F6;
+} */
+
+/* ===================================================================================== */
+
+.s2_btn_to_section_3_div {
+   width: 400px;
+   height: 100px;
+
+   margin-top: 100px;
+}
+
+.s2_btn_to_section_3 {
+   width: 400px;
+   height: 100px;
+
+   background-color: #B8D0FF;
+
+   font-size: 40px;
+}
+
+/* ============================ section 2 ============================== */
+
+/* ============================ section 3 ============================== */
+
+/* ================ main section ================ */
+
+.section_3 {
+   display: none;
+}
+
+/* .s3_main_section {
+   display: grid;
+   justify-content: center;
+   justify-items: center;
+} */
+
+.s3_btn_top_section {
+   width: 1200px;
+   height: 60px;
+
+   margin: 50px auto 0;
+
+   display: grid;
+   grid-template-columns: 120px 120px 120px 1fr 60px;
+}
+
+
+.s3_btn_sound {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+.s3_btn_word {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+.s3_btn_change_language {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+.s3_btn_number {
+   width: 60px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+.s3_card {
+   width: 1200px;
+   height: 600px;
+
+   background-color: white;
+   border: 1px solid black;
+
+   margin: 40px auto 0px;
+
+   position: relative;
+
+   display: grid;
+   align-content: center;
+}
+
+.s3_p_how_to_read {
+   font-size: 30px;
+   margin: 0;
+
+   position: absolute;
+   left: 20px;
+   bottom: 20px;
+}
+
+.s3_p_main_word {
+   font-size: 60px;
+   margin: 0;
+
+   text-align: center;
+}
+
+.s3_p_part_of_speech {
+   font-size: 30px;
+   text-align: right;
+   margin: 0;
+
+   position: absolute;
+   right: 20px;
+   bottom: 20px;
+}
+
+.s3_p_number {
+   font-size: 30px;
+   margin: 0;
+
+   position: absolute;
+   right: 20px;
+   top: 20px;
+}
+
+.s3_btn_bottom_section_1 {
+   display: grid;
+   grid-template-columns: 200px 1fr 200px;
+
+   width: 1200px;
+   height: 60px;
+
+   margin-top: 20px;
+   margin-bottom: 20px;
+
+   margin-left: 50px;
+
+}
+
+.s3_btn_bottom_section_1_center_wrapper {
+   width: 100%;
+   height: 60px;
+
+   display: grid;
+   justify-content: center;
+   /* align-content: center; */
+}
+
+.s3_btn_bottom_section_1_center_div {
+
+}
+
+.s3_btn_how_to_read {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+
+   /* margin-left: 50px; */
+}
+
+.s3_btn_repeat_sound {
+   width: 60px;
+   height: 60px;
+
+   margin-right: 20px;
+}
+
+.s3_btn_repeat_word {
+   width: 60px;
+   height: 60px;
+
+   margin-left: 20px;
+}
+
+.s3_btn_part_of_speech {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+
+   /* margin-right: 50px; */
+}
+
+/* ===================================================================================== */
+
+.s3_btn_bottom_section_2_wrapper {
+   width: 100%;
+   height: 60px;
+
+   display: flex;
+   justify-content: center;
+
+   margin-bottom: 20px;
+}
+
+.s3_select_num {
+   width: 200px;
+   height: 60px;
+
+   font-size: 40px;
+
+   margin-right: 20px;
+
+}
+
+.s3_btn_select_num {
+   width: 200px;
+   height: 60px;
+
+   background-color: rgb(147, 236, 199);
+
+   font-size: 30px;
+}
+
+/* ===================================================================================== */
+
+.s3_btn_bottom_section_3_wrapper {
+   width: 100%;
+   height: 60px;
+
+   display: flex;
+   justify-content: center;
+}
+
+.s3_btn_dictionary {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+
+   margin-right: 20px;
+}
+
+.s3_btn_next {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+
+   margin-right: 20px;
+}
+
+.s3_btn_translation {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+}
+
+/* ================ main section ================ */
+
+/* ================ dictionary section ========== */
+
+.s3_dictionary_section {
+   height: 95vh;
+
+   display: none;
+   justify-items: center;
+
+   overflow: auto;
+}
+
+.s3_dictionary_section_card {
+   width: 1200px;
+
+   background-color: white;
+   border: 1px solid black;
+
+   font-size: 40px;
+}
+
+.s3_ds_p_install_for_everyone {
+   margin: 10px;
+}
+
+.s3_ds_div_install_for_everyone {
+   width: 100%;
+   height: 60px;
+
+   display: flex;
+
+   margin-left: 10px;
+   margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ================================ */
+
+.s3_ds_div_1 {
+   height: 60px;
+   position: relative;
+}
+
+.s3_ds_main_word {
+   font-size: 50px;
+
+   margin: 0;
+
+   position: absolute;
+   left: 10px;
+}
+
+.s3_ds_btn_repeat_sound {
+   width: 60px;
+   height: 60px;
+
+   position: absolute;
+   right: 10px;
+}
+
+.s3_ds_how_to_read {
+   font-size: 30px;
+   color: #757575;
+
+   margin-top: 10px;
+
+   position: absolute;
+   right: 80px;
+}
+
+/* ================================ */
+
+.s3_ds_div_2 {
+   position: relative;
+
+   margin-top: 20px;
+}
+
+.s3_ds_translation {
+   font-size: 40px;
+
+   margin-top: 0;
+   margin-left: 10px;
+   margin-bottom: 0;
+}
+
+.s3_ds_part_of_speech {
+   font-size: 30px;
+
+   margin: 0;
+
+   position: absolute;
+   right: 10px;
+   bottom: 10px;
+}
+
+/* ================================ */
+
+.s3_ds_div_3 {
+   height: 60px;
+
+   margin-top: 20px;
+   padding-left: 10px;
+
+   display: flex;
+}
+
+.s3_ds_select_num {
+   width: 180px;
+   height: 50px;
+
+   font-size: 30px;
+
+   margin-right: 20px;
+}
+
+.s3_ds_dictionary_btn_install_for_one {
+   width: 180px;
+   height: 50px;
+
+   font-size: 28px;
+
+   background-color: #B8D0FF;
+}
+
+/* ================================ */
+
+
+
+.s3_ds_items_div_2 {
+   display: grid;
+   justify-items: end;
+   align-content: space-between;
+}
+
+
+
+
+
+
+
+.s3_ds_horizontal_line {
+   width: 98%;
+   border-top: 3px dashed black;
+
+   margin: 20px 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.s3_ds_btn_back {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+
+   margin-top: 40px;
+}
+
+.s3_ds_div_btn_back_2 {
+   width: 100%;
+
+   display: none;
+   justify-content: center;
+   justify-items: center;
+
+   position: absolute;
+   bottom: 20px;
+}
+
+.s3_ds_btn_back_2 {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+
+}
+
+/* ================ dictionary section ========== */
+
+/* ============================ section 3 ============================== */
+
+
+
+
+
+
+
+
+

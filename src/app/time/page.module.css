@@ -1,0 +1,49 @@
+.select {
+   width: 400px;
+   height: 100px;
+
+   margin: 20px auto;
+
+   background-color: #D7E5FF;
+   border: 1px solid black;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+}
+
+.select_background {
+   background-color: #AAE8F6;
+}
+
+.select_p {
+   font-size: 40px;
+   margin: 0;
+
+}
+
+.btn_link_div {
+   width: 500px;
+   height: 100px;
+
+   margin: 0 auto;
+
+   background-color: #B8D0FF;
+   border: 1px solid black;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+

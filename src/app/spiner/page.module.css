@@ -1,0 +1,31 @@
+
+.spiner {
+   border: 50px solid #f3f3f3;
+   border-top: 50px solid #3498db;
+   border-radius: 50%;
+   width: 200px;
+   height: 200px;
+   animation: spin 1s linear infinite;
+
+   margin: 300px auto 0;
+}
+
+@keyframes spin {
+
+   0% {
+      transform: rotate(0deg);
+   }
+
+   100% {
+      transform: rotate(360deg);
+   }
+
+} 
+
+
+
+
+
+
+
+

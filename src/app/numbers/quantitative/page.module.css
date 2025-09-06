@@ -1,0 +1,243 @@
+
+/* ============================ section 1 ============================== */
+
+.section_1 {
+   display: grid;
+   justify-content: center;
+   justify-items: center;
+}
+
+/* ===================================================================================== */
+
+.title {
+   font-size: 50px;
+   margin-top: 20px;
+   margin-bottom: 20px;
+   text-align: center;
+}
+
+/* ===================================================================================== */
+
+.two_colom {
+   display: grid;
+   grid-template-columns: 1fr 1fr;
+   align-content: center;
+   gap: 5px 20px;
+}
+
+/* ===================================================================================== */
+
+.category_button {
+   width: 450px;
+   height: 100px;
+
+   margin: 20px auto;
+
+   background-color: #D7E5FF;
+   border: 1px solid black;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+}
+
+.selected_category_button {
+   background-color: #AAE8F6;
+}
+
+.category_button_title {
+   font-size: 40px;
+   margin: 0;
+}
+
+/* ===================================================================================== */
+
+.p_select_sound_mode_or_word_mode {
+   font-size: 40px;
+
+   margin-top: 40px;
+   margin-bottom: 40px;
+}
+
+.btn_select_sound_mode_or_word_mode {
+   width: 200px;
+   height: 70px;
+
+   font-size: 40px;
+}
+
+/* ===================================================================================== */
+
+.btn_mode_sound {
+   width: 200px;
+   height: 70px;
+
+   font-size: 40px;
+
+   margin-right: 20px;
+}
+
+.btn_mode_number {
+   background-color: #D7E5FF;
+
+   width: 200px;
+   height: 70px;
+
+   font-size: 40px;
+
+   margin-left: 20px;
+}
+
+/* ===================================================================================== */
+
+.btn_begin {
+   width: 300px;
+   height: 100px;
+
+   font-size: 40px;
+
+   margin-top: 100px;
+}
+
+/* ============================ section 1 ============================== */
+
+/* ============================ section 2 ============================== */
+
+.section_2 {
+   display: grid;
+   justify-content: center;
+   justify-items: center;
+
+   display: none;
+}
+
+/* ===================================================================================== */
+
+.btn_top_section {
+   width: 1200px;
+   height: 60px;
+
+   margin-top: 50px;
+   margin-bottom: 30px;
+
+   display: grid;
+   grid-template-columns: 120px 120px;
+}
+
+.btn_sound {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+.btn_number {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+/* ===================================================================================== */
+
+.card {
+   width: 1200px;
+   height: 600px;
+
+   background-color: white;
+   border: 1px solid black;
+
+   margin: 0px auto ;
+
+   position: relative;
+
+   display: grid;
+   align-content: center;
+}
+
+.main_word {
+   font-size: 60px;
+   margin: 0;
+
+   text-align: center;
+}
+
+/* ===================================================================================== */
+
+.btn_bottom_section {
+   width: 1200px;
+   height: 60px;
+
+   margin: 40px auto;
+
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr;
+   justify-items: center;
+}
+
+/* ===================================================================================== */
+
+.btn_div_repeat_sound {
+   width: 100%;
+
+   display: grid;
+   justify-content: end;
+}
+
+.btn_repeat_sound {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+/* ===================================================================================== */
+
+.btn_div_repeat_number {
+   width: 100%;
+
+   display: grid;
+   justify-content: start;
+}
+
+.btn_repeat_number {
+   width: 100px;
+   height: 60px;
+
+   font-size: 28px;
+}
+
+/* ===================================================================================== */
+
+.btn_div_next {
+   width: 100%;
+
+   font-size: 28px;
+
+   display: grid;
+   justify-content: center;
+}
+
+.btn_next {
+   width: 200px;
+   height: 60px;
+
+   font-size: 25px;
+}
+
+/* ============================ section 2 ============================== */
+
+.player_general {
+   display: none;
+}
+
+/* ===================================================================================== */
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,123 @@
+/* ===================================================================================== */
+
+html {
+   background-color: white;
+}
+
+body {
+   margin: 0;
+   height: 100%; 
+   overflow: hidden;
+}
+ 
+a {
+   color: inherit;
+   text-decoration: none;
+}
+
+/* ===================================================================================== */
+
+#wrapper {
+   width: 1300px;   
+   height: 100vh;
+
+   margin: 0 auto;
+
+   background-color: #E5E5E5;
+
+   position: relative;
+
+   overflow-y: auto;      /* добавляет прокрутку */
+   scrollbar-width: none; /* убирает видимость прокрутки */
+}
+
+/* and (min-width:800px) */
+
+@media screen and (max-width:1200px) {
+
+   #wrapper {
+      width: 100%;
+   }
+
+}
+
+/* ===================================================================================== */
+
+#content {
+   padding: 10px;
+   margin: 0 auto;
+}
+
+
+
+
+
+
+
+
+
+
+@font-face { font-family: 'font_1'; src: url('../../public/fonts/BadScript-Regular.ttf'); }
+@font-face { font-family: 'font_2'; src: url('../../public/fonts/CactusClassicalSerif-Regular.ttf'); }
+
+@font-face { font-family: 'font_3'; src: url('../../public/fonts/CharisSIL-Regular.ttf'); }
+@font-face { font-family: 'font_4'; src: url('../../public/fonts/ComicRelief-Regular.ttf'); }
+
+@font-face { font-family: 'font_5'; src: url('../../public/fonts/Gabriela-Regular.ttf'); }
+@font-face { font-family: 'font_6'; src: url('../../public/fonts/Inter_28pt-Italic.ttf'); }
+
+@font-face { font-family: 'font_7'; src: url('../../public/fonts/Jura-VariableFont_wght.ttf'); }
+@font-face { font-family: 'font_8'; src: url('../../public/fonts/Kurale-Regular.ttf'); }
+
+@font-face { font-family: 'font_9'; src: url('../../public/fonts/Ledger-Regular.ttf'); }
+@font-face { font-family: 'font_10'; src: url('../../public/fonts/MartianMono-VariableFont_wdth,wght.ttf'); }
+
+@font-face { font-family: 'font_11'; src: url('../../public/fonts/Merriweather-VariableFont_opsz,wdth,wght.ttf'); }
+@font-face { font-family: 'font_12'; src: url('../../public/fonts/Nobile-MediumItalic.ttf'); }
+
+@font-face { font-family: 'font_13'; src: url('../../public/fonts/Oranienbaum-Regular.ttf'); }
+@font-face { font-family: 'font_14'; src: url('../../public/fonts/OverpassMono-VariableFont_wght.ttf'); }
+
+@font-face { font-family: 'font_15'; src: url('../../public/fonts/Pangolin-Regular.ttf'); }
+@font-face { font-family: 'font_16'; src: url('../../public/fonts/PlayfairDisplay-VariableFont_wght.ttf'); }
+
+@font-face { font-family: 'font_17'; src: url('../../public/fonts/Play-Regular.ttf'); }
+@font-face { font-family: 'font_18'; src: url('../../public/fonts/RobotoSerif-Italic-VariableFont_GRAD,opsz,wdth,wght.ttf'); }
+
+@font-face { font-family: 'font_19'; src: url('../../public/fonts/Roboto-VariableFont_wdth,wght.ttf'); }
+@font-face { font-family: 'font_20'; src: url('../../public/fonts/SawarabiGothic-Regular.ttf'); }
+
+@font-face { font-family: 'font_21'; src: url('../../public/fonts/ShantellSans-Italic-VariableFont_BNCE,INFM,SPAC,wght.ttf'); }
+@font-face { font-family: 'font_22'; src: url('../../public/fonts/STIXTwoText-Italic-VariableFont_wght.ttf'); }
+
+@font-face { font-family: 'font_23'; src: url('../../public/fonts/ZenAntique-Regular.ttf'); }
+@font-face { font-family: 'font_24'; src: url('../../public/fonts/ZenKurenaido-Regular.ttf'); }
+
+@font-face { font-family: 'font_25'; src: url('../../public/fonts/ZenMaruGothic-Bold.ttf'); }
+@font-face { font-family: 'font_26'; src: url('../../public/fonts/ZenMaruGothic-Light.ttf'); }
+
+
+
+
+
+
+
+/* @font-face { font-family: 'font_49'; src: url('../../public/fonts/'); }
+@font-face { font-family: 'font_50'; src: url('../../public/fonts/'); }
+
+@font-face { font-family: 'font_51'; src: url('../../public/fonts/'); }
+@font-face { font-family: 'font_52'; src: url('../../public/fonts/'); }
+
+@font-face { font-family: 'font_53'; src: url('../../public/fonts/'); }
+@font-face { font-family: 'font_54'; src: url('../../public/fonts/'); }
+
+@font-face { font-family: 'font_55'; src: url('../../public/fonts/'); }
+@font-face { font-family: 'font_56'; src: url('../../public/fonts/'); }
+
+@font-face { font-family: 'font_57'; src: url('../../public/fonts/'); }
+@font-face { font-family: 'font_58'; src: url('../../public/fonts/'); }
+
+@font-face { font-family: 'font_59'; src: url('../../public/fonts/'); }
+@font-face { font-family: 'font_60'; src: url('../../public/fonts/'); } */
+
+

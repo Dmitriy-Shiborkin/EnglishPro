@@ -1,0 +1,94 @@
+/* ===================================================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===================================================================================== */
+
+.entrance {
+   font-size: 100px;
+   margin-top: 20px;
+   margin-bottom: 40px;
+   text-align: center;
+}
+
+.title {
+   font-size: 50px;
+   margin-top: 20px;
+   margin-bottom: 40px;
+   text-align: center;
+}
+
+/* ===================================================================================== */
+
+.input_div{
+   width: 400px;
+   height: 50px;
+
+   margin: 20px auto;
+}
+
+.input {
+   width: 400px;
+   height: 50px;
+
+   font-size: 40px;
+}
+
+/* ===================================================================================== */
+
+.btn_register_div {
+   width: 420px;
+   height: 70px;
+
+   margin: 30px auto;
+}
+
+.btn_register {
+   width: 420px;
+   height: 70px;
+
+   font-size: 40px;
+}
+
+/* ===================================================================================== */
+
+.btn_link_div {
+   width: 300px;
+   height: 60px;
+
+   margin: 0 auto;
+
+   background-color: #B8D0FF;
+   border: 1px solid black;
+
+   display: grid;
+   justify-content: center;
+   align-content: center;
+}
+
+.btn_link_p {
+   font-size: 40px;
+}
+
+/* ===================================================================================== */
+
+
+
+
+
+
+
+
